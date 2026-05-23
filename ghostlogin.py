@@ -129,7 +129,7 @@ def ssh_brute_force(target_ips, users, passwords):
 				break
 			for passwd in passwords:
 				print(f"    [~] Attempting -> {user}:{passwd}          ", end="\r")
-				time.sleep(0.05)
+				time.sleep(0.5)
 				ssh_client = paramiko.SSHClient()
 				ssh_client.set_missing_host_key_policy(paramiko.AutoAddPolicy())
 				try:
